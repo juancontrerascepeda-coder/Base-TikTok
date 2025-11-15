@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"id_video":{"$numberInt":"1"}},"name":"id_video_1"}],"uuid":"10ecd6bdfc874abea3f52cbebf3a3bd2","collectionName":"interacciones","type":"collection"}
